@@ -12,6 +12,9 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { Header } from "../components/site/Header";
+import { Footer } from "../components/site/Footer";
+import { FloatingContact } from "../components/site/FloatingContact";
 
 function NotFoundComponent() {
   return (
@@ -81,33 +84,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Dr. Name | Obstetrician & Gynaecologist" },
+      { name: "theme-color", content: "#0f4c58" },
+      { title: "Dr. Name | Obstetrician & Gynaecologist in Mumbai" },
       {
         name: "description",
-        content: "Compassionate obstetric and gynaecological care for every stage of her life.",
-      },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Dr. Name | Obstetrician & Gynaecologist" },
-      {
-        property: "og:description",
-        content: "Compassionate obstetric and gynaecological care for every stage of her life.",
+        content:
+          "Compassionate obstetric and gynaecological care for pregnancy, fertility, and every stage of a woman's health in Mumbai.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:card", content: "summary" },
     ],
     links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
-      },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "stylesheet", href: appCss },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
@@ -136,7 +125,18 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-white"
+      >
+        Skip to content
+      </a>
+      <Header />
+      <main id="main" className="pb-[4.5rem] md:pb-0">
+        <Outlet />
+      </main>
+      <Footer />
+      <FloatingContact />
     </QueryClientProvider>
   );
 }

@@ -1,24 +1,23 @@
-# Pixel Perfect Replica (15)
+# Dr. Name: Clinic Website (demo)
 
-Implement exactly the screenshot and nothing else
+Multipage website for an obstetrician & gynaecologist. Booking is **direct WhatsApp / call only** (no forms).
 
-This project was built with [Lovable](https://lovable.dev).
+## Pages
+`/` Home · `/about` · `/services` · `/services/<slug>` (9 service pages) · `/conditions` · `/patient-guide` (journey + FAQs) · `/contact`
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/cd7c10b9-8fef-460f-8078-270b7065ed49).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
+## Run
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
 npm i
-npm run dev
+npm run dev      # open the local URL Vite prints
+npm run build
+npm test
 ```
+
+## Replace for production (all demo placeholders)
+- `src/config.ts`: doctor name, qualification, years of experience, phone, **WhatsApp number**, address, hours, map links, social links
+- `public/images/doctor.jpg`: drop the real doctor photo here; it appears on Home and About automatically
+- `src/data/site.ts`: services, conditions, FAQs, testimonials (all editable text)
+- Check testimonials and experience/delivery numbers with the client before going live; medical advertising rules in India may restrict some claims.
+
+## Theme
+Colors and fonts live in `src/styles.css` (`:root` variables). Fonts are bundled locally (Newsreader + Figtree).

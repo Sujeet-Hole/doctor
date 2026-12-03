@@ -1,5 +1,8 @@
 # Build roadmap
 
-- [ ] Create the complete clinic website, editable clinic configuration, interactions, and accessible responsive layouts.
-- [ ] Generate original doctor portraits and service-specific clinic imagery.
-- [ ] Verify desktop/mobile rendering, route metadata, tests, and build health.
+- [x] Multipage clinic website (Home, About, Services + 9 detail pages, Conditions, Patient Guide, Contact)
+- [x] Direct WhatsApp booking with pre-filled messages (no forms)
+- [x] Clinical teal theme, responsive desktop/mobile
+- [x] Route metadata, tests, and build verified
+- [ ] Real doctor details, photo, and verified content (after client confirmation)
+- [ ] Production pass: analytics, sitemap, real map, domain

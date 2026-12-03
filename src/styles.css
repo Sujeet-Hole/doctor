@@ -1,19 +1,19 @@
 @import "tailwindcss" source(none);
-@source "../src";
 @import "tw-animate-css";
+@import "@fontsource-variable/figtree";
+@import "@fontsource-variable/newsreader";
+@source "../src";
 
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --radius-sm: calc(var(--radius) - 6px);
-  --radius-md: calc(var(--radius) - 4px);
-  --radius-lg: calc(var(--radius) - 2px);
-  --radius-xl: var(--radius);
-  --radius-2xl: calc(var(--radius) + 6px);
-  --radius-3xl: calc(var(--radius) + 10px);
-  --radius-4xl: calc(var(--radius) + 14px);
-  --font-sans: var(--font-body);
-  --font-display: var(--font-heading);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+  --font-display: "Newsreader Variable", Georgia, serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -33,73 +33,42 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-clinic-plum: var(--clinic-plum);
-  --color-clinic-deep-plum: var(--clinic-deep-plum);
-  --color-clinic-blush: var(--clinic-blush);
-  --color-clinic-rose: var(--clinic-rose);
-  --color-clinic-pink: var(--clinic-pink);
-  --color-clinic-sage: var(--clinic-sage);
-  --color-clinic-charcoal: var(--clinic-charcoal);
-  --color-clinic-star: var(--clinic-star);
+  --color-ink: var(--ink);
+  --color-teal: var(--teal);
+  --color-mist: var(--mist);
+  --color-line: var(--line);
+  --color-wa: var(--wa);
+  --color-wa-hover: var(--wa-hover);
 }
 
 :root {
-  --radius: 22px;
-  --font-heading: "Fraunces", Georgia, serif;
-  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
-  --background: oklch(0.9618 0.0167 3.65);
-  --foreground: oklch(0.2684 0.0285 313.34);
-  --card: oklch(0.988 0.006 8);
-  --card-foreground: oklch(0.2684 0.0285 313.34);
-  --popover: oklch(0.988 0.006 8);
-  --popover-foreground: oklch(0.2684 0.0285 313.34);
-  --primary: oklch(0.4083 0.1309 349.76);
-  --primary-foreground: oklch(0.985 0.005 15);
-  --secondary: oklch(0.9346 0.0125 156.99);
-  --secondary-foreground: oklch(0.2684 0.0285 313.34);
-  --muted: oklch(0.8997 0.0418 1.15);
-  --muted-foreground: oklch(0.454 0.034 335);
-  --accent: oklch(0.7859 0.0972 2.22);
-  --accent-foreground: oklch(0.3481 0.0981 343.26);
-  --destructive: oklch(0.56 0.19 25);
-  --destructive-foreground: oklch(0.98 0.01 20);
-  --border: oklch(0.862 0.028 4);
-  --input: oklch(0.862 0.028 4);
-  --ring: oklch(0.7859 0.0972 2.22);
-  --clinic-plum: oklch(0.4083 0.1309 349.76);
-  --clinic-deep-plum: oklch(0.3481 0.0981 343.26);
-  --clinic-blush: oklch(0.9618 0.0167 3.65);
-  --clinic-rose: oklch(0.8997 0.0418 1.15);
-  --clinic-pink: oklch(0.7859 0.0972 2.22);
-  --clinic-sage: oklch(0.9346 0.0125 156.99);
-  --clinic-charcoal: oklch(0.2684 0.0285 313.34);
-  --clinic-star: oklch(0.78 0.16 78);
-  --clinic-image-gradient: linear-gradient(135deg, var(--clinic-deep-plum), var(--clinic-pink), var(--clinic-blush));
-  --clinic-shadow: 0 18px 48px -26px color-mix(in oklab, var(--clinic-deep-plum) 32%, transparent);
-  --clinic-shadow-soft: 0 8px 26px -16px color-mix(in oklab, var(--clinic-deep-plum) 22%, transparent);
-  --hero-font-size: 3.25rem;
-  --section-font-size: 2.2rem;
-}
-
-@media (min-width: 768px) {
-  :root {
-    --hero-font-size: 4.25rem;
-    --section-font-size: 2.8rem;
-  }
-}
-
-@media (min-width: 1440px) {
-  :root {
-    --hero-font-size: 5rem;
-    --section-font-size: 3.25rem;
-  }
-}
-
-@media (min-width: 1800px) {
-  :root {
-    --hero-font-size: 5.5rem;
-    --section-font-size: 3.5rem;
-  }
+  --radius: 12px;
+  /* Calm clinical palette: deep teal + cool white, WhatsApp green for contact actions only */
+  --background: #f7fafa;
+  --foreground: #16323a;
+  --card: #ffffff;
+  --card-foreground: #16323a;
+  --popover: #ffffff;
+  --popover-foreground: #16323a;
+  --primary: #0f4c58;
+  --primary-foreground: #ffffff;
+  --secondary: #e7f0f0;
+  --secondary-foreground: #16323a;
+  --muted: #edf4f4;
+  --muted-foreground: #4a6168;
+  --accent: #d6ebe9;
+  --accent-foreground: #0f4c58;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --border: #d5e3e4;
+  --input: #d5e3e4;
+  --ring: #1b7f8c;
+  --ink: #0b2e36;
+  --teal: #176b75;
+  --mist: #eaf3f3;
+  --line: #d5e3e4;
+  --wa: #12804d;
+  --wa-hover: #0e6b40;
 }
 
 * {
@@ -108,8 +77,8 @@
 }
 
 html {
-  scroll-behavior: auto;
-  scroll-padding-top: 6rem;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -117,246 +86,77 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-body);
-  font-size: 1.05rem;
-  line-height: 1.7;
-  letter-spacing: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
 }
 
-button:focus-visible,
 a:focus-visible,
-iframe:focus-visible {
+button:focus-visible,
+summary:focus-visible {
   outline: 3px solid var(--ring);
   outline-offset: 3px;
+  border-radius: 6px;
 }
 
 ::selection {
-  background: var(--clinic-rose);
-  color: var(--clinic-deep-plum);
+  background: var(--accent);
+  color: var(--ink);
 }
 
-.clinic-container {
-  width: min(100%, 1400px);
+.container-x {
+  width: min(100%, 1180px);
   margin-inline: auto;
-  padding-inline: clamp(1rem, 3vw, 3rem);
+  padding-inline: clamp(1rem, 4vw, 2rem);
 }
 
-.clinic-display {
-  color: var(--clinic-plum);
-  font-family: var(--font-heading);
-  font-variation-settings: "SOFT" 100, "WONK" 0;
-  letter-spacing: 0;
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .faq-chevron {
+  transform: rotate(180deg);
 }
 
-.clinic-hero-title {
-  font-size: var(--hero-font-size);
-  font-weight: 600;
-  line-height: 1.06;
-  text-wrap: balance;
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
-
-.clinic-section-title {
-  font-size: var(--section-font-size);
-  font-weight: 600;
-  line-height: 1.1;
-  text-wrap: balance;
+.rise {
+  animation: rise 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
-
-.clinic-card-title {
-  color: var(--clinic-plum);
-  font-family: var(--font-heading);
-  font-size: 1.45rem;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: 0;
+.rise-2 {
+  animation-delay: 120ms;
 }
-
-.clinic-container h1,
-.clinic-container h2,
-.clinic-container h3,
-.clinic-container h4 {
-  letter-spacing: 0;
-}
-
-.clinic-button {
-  min-height: 3.15rem;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  background: var(--primary);
-  color: var(--primary-foreground);
-  padding-inline: 1.4rem;
-  font-family: var(--font-body);
-  font-size: 0.98rem;
-  font-weight: 600;
-  letter-spacing: 0;
-  box-shadow: var(--clinic-shadow-soft);
-  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
-}
-
-.clinic-button:hover {
-  background: var(--clinic-deep-plum);
-  transform: translateY(-2px);
-  box-shadow: var(--clinic-shadow);
-}
-
-.clinic-button-outline {
-  border-color: color-mix(in oklab, var(--clinic-plum) 48%, transparent);
-  background: color-mix(in oklab, var(--background) 78%, transparent);
-  color: var(--clinic-plum);
-  box-shadow: none;
-}
-
-.clinic-button-outline:hover {
-  background: var(--clinic-rose);
-  color: var(--clinic-deep-plum);
-}
-
-.clinic-icon-tile {
-  display: grid;
-  width: 3.25rem;
-  aspect-ratio: 1;
-  place-items: center;
-  border: 1px solid color-mix(in oklab, var(--clinic-plum) 12%, transparent);
-  border-radius: 1.15rem;
-  background: color-mix(in oklab, var(--clinic-rose) 48%, var(--background));
-  color: var(--clinic-plum);
-}
-
-.clinic-soft-shadow {
-  box-shadow: var(--clinic-shadow-soft);
-}
-
-.clinic-image-fallback {
-  display: grid;
-  width: 100%;
-  height: 100%;
-  place-items: center;
-  background: var(--clinic-image-gradient);
-  color: var(--primary-foreground);
-}
-
-.clinic-image-fallback svg {
-  width: 3rem;
-  height: 3rem;
-}
-
-.clinic-nav-link {
-  position: relative;
-  color: var(--clinic-charcoal);
-  font-size: 0.9rem;
-  font-weight: 600;
-  transition: color 180ms ease;
-}
-
-.clinic-nav-link::after {
-  position: absolute;
-  right: 0;
-  bottom: -0.5rem;
-  left: 0;
-  height: 2px;
-  border-radius: 999px;
-  background: var(--clinic-pink);
-  content: "";
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 180ms ease;
-}
-
-.clinic-nav-link:hover {
-  color: var(--clinic-plum);
-}
-
-.clinic-nav-link:hover::after {
-  transform: scaleX(1);
-}
-
-.clinic-service-image {
-  overflow: hidden;
-  border-radius: 1.15rem;
-  background: var(--clinic-image-gradient);
-}
-
-.clinic-service-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 600ms cubic-bezier(0.2, 0.7, 0.25, 1);
-}
-
-.clinic-service-card:hover .clinic-service-image img {
-  transform: scale(1.055);
-}
-
-.clinic-service-card,
-.clinic-condition-card,
-.clinic-testimonial-card {
-  border: 1px solid color-mix(in oklab, var(--clinic-plum) 9%, transparent);
-  border-radius: var(--radius);
-  box-shadow: var(--clinic-shadow-soft);
-}
-
-.clinic-service-card {
-  background: color-mix(in oklab, var(--clinic-sage) 82%, var(--background));
-  transition: transform 220ms ease, box-shadow 220ms ease;
-}
-
-.clinic-service-card:hover,
-.clinic-condition-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--clinic-shadow);
-}
-
-.clinic-condition-card {
-  background: color-mix(in oklab, var(--clinic-sage) 68%, var(--background));
-  transition: transform 220ms ease, box-shadow 220ms ease;
-}
-
-.clinic-testimonial-card {
-  background: color-mix(in oklab, var(--background) 82%, var(--clinic-rose));
-}
-
-.clinic-faq-row {
-  border-bottom: 1px solid color-mix(in oklab, var(--clinic-plum) 14%, transparent);
-}
-
-.clinic-leaf-sway {
-  transform-origin: bottom center;
-  animation: leaf-sway 5.5s ease-in-out infinite;
-}
-
-.clinic-soft-pulse {
-  animation: soft-pulse 3.5s ease-in-out infinite;
-}
-
-.clinic-timeline-line {
-  transform-origin: top center;
-}
-
-.clinic-scrollbar {
-  transform-origin: left center;
-}
-
-@keyframes leaf-sway {
-  0%, 100% { transform: rotate(-5deg); }
-  50% { transform: rotate(6deg); }
-}
-
-@keyframes soft-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--clinic-pink) 28%, transparent); }
-  50% { box-shadow: 0 0 0 9px transparent; }
+.rise-3 {
+  animation-delay: 240ms;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   *,
   *::before,
   *::after {
-    scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
